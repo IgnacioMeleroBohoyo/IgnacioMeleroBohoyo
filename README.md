@@ -18,7 +18,7 @@ Proyectos Destacados
 [Pagina web administración escrchc] Desarrollé tanto la pagina web que se puede ver online en google y su base de datos y manejo.
 
 Debostraciones de uso de codigos paso a paso:
--https://ignaciomelerobohoyo.github.io/try_catcheLV2/
+
 
 
 
