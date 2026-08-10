@@ -17,8 +17,8 @@ Proyectos Destacados
 [Chambita]: TFG del grado superio donde creamos tanto pagina web como aplicacion para dispositivos moviles con el fin de encontrar pracitcas.
 [Pagina web administración escrchc] Desarrollé tanto la pagina web que se puede ver online en google y su base de datos y manejo.
 
-Debostraciones de aplicacion de codigo:
--
+Debostraciones de uso de codigos paso a paso:
+-https://ignaciomelerobohoyo.github.io/try_catcheLV2/
 
 
 
