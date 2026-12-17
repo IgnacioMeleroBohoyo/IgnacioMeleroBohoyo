@@ -14,6 +14,9 @@ Estoy consolidando lo aprendido en el ciclo con proyectos pequeños y frecuentes
 
 ## Proyectos destacados
 
+- [api-biblioteca-spring-boot](https://github.com/IgnacioMeleroBohoyo/api-biblioteca-spring-boot) — API REST completa de biblioteca: Spring Boot 3, JPA con relaciones, DTO, validación, paginación, préstamos y tests con JUnit/Mockito.
+- [biblioteca-angular-frontend](https://github.com/IgnacioMeleroBohoyo/biblioteca-angular-frontend) — Frontend Angular + TypeScript que consume la API de biblioteca: listado, búsqueda y formularios reactivos.
+- [supervivencia-2d-coop](https://github.com/IgnacioMeleroBohoyo/supervivencia-2d-coop) — Videojuego 2D de supervivencia cooperativo multijugador en Java y web: historia de rescate, mapa gigante por zonas, mutantes, saqueadores, base con supervivientes y huertos. [Jugar en el navegador](https://ignaciomelerobohoyo.github.io/supervivencia-2d-coop/)
 - [spring-boot-api-tareas](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-tareas) — API REST CRUD de tareas con Spring Boot 3, validación y códigos HTTP.
 - [java-streams-practica](https://github.com/IgnacioMeleroBohoyo/java-streams-practica) — Streams, records y lambdas en Java 21.
 - [Spring_angular_bliblioteca](https://github.com/IgnacioMeleroBohoyo/Spring_angular_bliblioteca) — Proyecto Spring Boot + Angular.
