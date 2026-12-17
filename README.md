@@ -1,40 +1,101 @@
- ¡Hola! Soy Ignacio Melero 
+# ¡Hola! Soy Ignacio Melero Bohoyo
 
-Desarrollador de Aplicaciones Multiplataforma (DAM) enfocado en el desarrollo Backend con Java y la gestión de bases de datos con SQL. Me apasiona crear código limpio, estructurado y encontrar soluciones eficientes a problemas complejos.
+Desarrollador junior finalizando el Grado Superior en **Desarrollo de Aplicaciones Multiplataforma (DAM)**, enfocado en backend con **Java y Spring Boot** y en bases de datos con **SQL**.
 
+Estoy consolidando lo aprendido en el ciclo con proyectos pequeños y frecuentes, y avanzando paso a paso hacia temas más completos: APIs REST bien estructuradas, persistencia con JPA, tests, seguridad y despliegue.
 
+## Tecnologías
 
- Tecnologías y Herramientas
+- **Lenguajes:** Java 17/21, SQL, TypeScript, JavaScript, Kotlin, HTML5, CSS3
+- **Backend:** Spring Boot, APIs REST, JDBC, DAO, Hibernate
+- **Frontend y móvil:** Angular, Android con Kotlin
+- **Bases de datos:** PostgreSQL, MySQL, SQLite
+- **Herramientas:** Git, GitHub, Maven, IntelliJ IDEA, VS Code
 
- Lenguajes de Programación: Java, SQL (puedes añadir aquí otros si has dado C#, Kotlin o Python)
- Bases de Datos: MySQL, SQLite / PostgreSQL (añade las que hayas usado en clase)
-  Herramientas y Entornos: Git, GitHub, IntelliJ IDEA, Eclipse
+## Proyectos destacados
 
+- [spring-boot-api-tareas](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-tareas) — API REST CRUD de tareas con Spring Boot 3, validación y códigos HTTP.
+- [java-streams-practica](https://github.com/IgnacioMeleroBohoyo/java-streams-practica) — Streams, records y lambdas en Java 21.
+- [Spring_angular_bliblioteca](https://github.com/IgnacioMeleroBohoyo/Spring_angular_bliblioteca) — Proyecto Spring Boot + Angular.
+- [Tienda-Comparadora-Back](https://github.com/IgnacioMeleroBohoyo/Tienda-Comparadora-Back) — Backend de una tienda comparadora de precios.
+- [Chambita1](https://github.com/IgnacioMeleroBohoyo/Chambita1) — Proyecto final de DAM: web y aplicación móvil para encontrar prácticas.
+- [ESCRICH-WEB3](https://github.com/IgnacioMeleroBohoyo/ESCRICH-WEB3) — Página web y base de datos para una administración de fincas.
+- [portfolio-dam1](https://github.com/IgnacioMeleroBohoyo/portfolio-dam1) — Portfolio personal de DAM.
 
+## Ruta de aprendizaje por materias
 
-Proyectos Destacados
+### Java: fundamentos, POO y colecciones
 
-[Chambita]: TFG del grado superio donde creamos tanto pagina web como aplicacion para dispositivos moviles con el fin de encontrar pracitcas.
-[Pagina web administración escrchc] Desarrollé tanto la pagina web que se puede ver online en google y su base de datos y manejo.
+- [Ejercicios-Basicos-Java-POO](https://github.com/IgnacioMeleroBohoyo/Ejercicios-Basicos-Java-POO)
+- [Ejercicios-POO-Herencia-e-Interfaces](https://github.com/IgnacioMeleroBohoyo/Ejercicios-POO-Herencia-e-Interfaces)
+- [Ejercicios-Colecciones-Java](https://github.com/IgnacioMeleroBohoyo/Ejercicios-Colecciones-Java)
+- [codigo_simple_try_catch](https://github.com/IgnacioMeleroBohoyo/codigo_simple_try_catch)
+- [Conversor_unidades](https://github.com/IgnacioMeleroBohoyo/Conversor_unidades)
+- [Ejercicio-Examen-Java](https://github.com/IgnacioMeleroBohoyo/Ejercicio-Examen-Java)
+- [java-streams-practica](https://github.com/IgnacioMeleroBohoyo/java-streams-practica)
 
-Debostraciones de uso de codigos paso a paso:
+### Persistencia: JDBC, DAO, SQLite e Hibernate
 
--En proceso pero esta es una tienda que compara precios y ofetas de otras tiendas utilice angular, Spring boot, java, css, html sigo ampliando: https://github.com/IgnacioMeleroBohoyo/Spring_angular_bliblioteca 
+- [Ejercicios_conexion_BBDD](https://github.com/IgnacioMeleroBohoyo/Ejercicios_conexion_BBDD)
+- [Ejercicios_JDBC_y_SQLite](https://github.com/IgnacioMeleroBohoyo/Ejercicios_JDBC_y_SQLite)
+- [Java_uso_persistencia_SQLite](https://github.com/IgnacioMeleroBohoyo/Java_uso_persistencia_SQLite)
+- [Persistencia-con-JDBC-y-Base-de-Datos-SQLit](https://github.com/IgnacioMeleroBohoyo/Persistencia-con-JDBC-y-Base-de-Datos-SQLit)
+- [programa_uso_dao](https://github.com/IgnacioMeleroBohoyo/programa_uso_dao)
+- [Examen_DAO](https://github.com/IgnacioMeleroBohoyo/Examen_DAO)
+- [Prueba_Ejercicio_DAOLV2](https://github.com/IgnacioMeleroBohoyo/Prueba_Ejercicio_DAOLV2)
+- [Prueva_de_VuelosDAO](https://github.com/IgnacioMeleroBohoyo/Prueva_de_VuelosDAO)
+- [Prueba-de-ejercicio-completo-y-manejando-errores-de-veiculos-](https://github.com/IgnacioMeleroBohoyo/Prueba-de-ejercicio-completo-y-manejando-errores-de-veiculos-)
+- [Prueba_primera_aplicaci-n](https://github.com/IgnacioMeleroBohoyo/Prueba_primera_aplicaci-n)
+- [CONEXIONES_DEFINITIVA-CON-ANDRES](https://github.com/IgnacioMeleroBohoyo/CONEXIONES_DEFINITIVA-CON-ANDRES)
+- [Examen-Hibernate-Andres-11-12-2026](https://github.com/IgnacioMeleroBohoyo/Examen-Hibernate-Andres-11-12-2026)
 
-Proyectos subidos a github sencillos del uso de java:
+### Spring Boot y APIs REST
 
--https://github.com/IgnacioMeleroBohoyo/Examen_DAO
--https://github.com/IgnacioMeleroBohoyo/Prueba-de-ejercicio-completo-y-manejando-errores-de-veiculos-DAO
--https://github.com/IgnacioMeleroBohoyo/Prueva_de_VuelosDAO
--https://github.com/IgnacioMeleroBohoyo/Prueba_primera_aplicaci-n
--https://github.com/IgnacioMeleroBohoyo/Persistencia-con-JDBC-y-Base-de-Datos-SQLit
--https://github.com/IgnacioMeleroBohoyo/codigo_simple_try_catch
--https://github.com/IgnacioMeleroBohoyo/Prueba_Ejercicio_DAOLV2
+- [Progrmas_SpringBoot](https://github.com/IgnacioMeleroBohoyo/Progrmas_SpringBoot)
+- [ejercicios_springboot](https://github.com/IgnacioMeleroBohoyo/ejercicios_springboot)
+- [Ejercicios_springboot1](https://github.com/IgnacioMeleroBohoyo/Ejercicios_springboot1)
+- [Ejercicios_springboot2](https://github.com/IgnacioMeleroBohoyo/Ejercicios_springboot2)
+- [Api](https://github.com/IgnacioMeleroBohoyo/Api)
+- [spring-boot-api-tareas](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-tareas)
 
+### Angular y TypeScript
 
- ¿Cómo contactar conmigo?
+- [Ejercicio-1-Angular](https://github.com/IgnacioMeleroBohoyo/Ejercicio-1-Angular)
+- [ejercicio2_angular](https://github.com/IgnacioMeleroBohoyo/ejercicio2_angular)
+- [mi-actividad-1](https://github.com/IgnacioMeleroBohoyo/mi-actividad-1)
+- [Spring_angular_bliblioteca](https://github.com/IgnacioMeleroBohoyo/Spring_angular_bliblioteca)
+- [Tienda-Comparadora-Back](https://github.com/IgnacioMeleroBohoyo/Tienda-Comparadora-Back)
 
-- LinkedIn: https://www.linkedin.com/in/ignacio-melero-bohoyo-desarrollador-de-aplicaci%C3%B3nes-multiplataforma/
-- Correo electrónico:i ignaciomelerobohoy@gmail.com
-- una pequeña muestra de un portafolio creado por mi con todos los conocimientos apredidos en clase y algo mas estudiado por mi cuenta:
-- https://ignaciomelerobohoyo.github.io/portfolio-dam1/
+### Kotlin y Android
+
+- [Ejercicio1_Kotlin](https://github.com/IgnacioMeleroBohoyo/Ejercicio1_Kotlin)
+- [Ejercicio2-Kotlin-Calculadora](https://github.com/IgnacioMeleroBohoyo/Ejercicio2-Kotlin-Calculadora)
+- [Ejercicio1_Android](https://github.com/IgnacioMeleroBohoyo/Ejercicio1_Android)
+- [Ejercicio2_Android](https://github.com/IgnacioMeleroBohoyo/Ejercicio2_Android)
+- [Ejercicio3_Android](https://github.com/IgnacioMeleroBohoyo/Ejercicio3_Android)
+- [Tarea_Ejercicios_Android](https://github.com/IgnacioMeleroBohoyo/Tarea_Ejercicios_Android)
+
+### Proyectos web y completos
+
+- [Escrich](https://github.com/IgnacioMeleroBohoyo/Escrich)
+- [ESCRICH-WEB3](https://github.com/IgnacioMeleroBohoyo/ESCRICH-WEB3)
+- [Chambita1](https://github.com/IgnacioMeleroBohoyo/Chambita1)
+- [portfolio-dam1](https://github.com/IgnacioMeleroBohoyo/portfolio-dam1)
+
+## En qué estoy avanzando
+
+Estoy pasando de ejercicios sueltos a proyectos cada vez más completos:
+
+1. Consolidar Java moderno: streams, records, Optional, fechas y ficheros.
+2. APIs REST con Spring Boot: validación, DTO, manejo de errores y paginación.
+3. Persistencia con Spring Data JPA y PostgreSQL.
+4. Tests con JUnit y Mockito.
+5. Seguridad básica con Spring Security y JWT.
+6. Angular con formularios, rutas y consumo de APIs.
+7. Docker y GitHub Actions para ejecutar y comprobar los proyectos.
+
+## Contacto
+
+- LinkedIn: https://www.linkedin.com/in/ignacio-melero-bohoyo-desarrollador-de-aplicaciones-multiplataforma/
+- Correo: ignaciomelerobohoyo@gmail.com
+- Portfolio: https://ignaciomelerobohoyo.github.io/portfolio-dam1/
