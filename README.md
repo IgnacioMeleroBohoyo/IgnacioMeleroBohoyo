@@ -16,6 +16,8 @@ Estoy consolidando lo aprendido en el ciclo con proyectos pequeños y frecuentes
 
 - [api-biblioteca-spring-boot](https://github.com/IgnacioMeleroBohoyo/api-biblioteca-spring-boot) — API REST completa de biblioteca: Spring Boot 3, JPA con relaciones, DTO, validación, paginación, préstamos y tests con JUnit/Mockito.
 - [biblioteca-angular-frontend](https://github.com/IgnacioMeleroBohoyo/biblioteca-angular-frontend) — Frontend Angular + TypeScript que consume la API de biblioteca: listado, búsqueda y formularios reactivos.
+- [java-optional-fechas-ficheros](https://github.com/IgnacioMeleroBohoyo/java-optional-fechas-ficheros) — Agenda de eventos en Java moderno: Optional, java.time, ficheros NIO, records y enums.
+- [sql-consultas-tienda](https://github.com/IgnacioMeleroBohoyo/sql-consultas-tienda) — Consultas SQL de una tienda: JOIN, GROUP BY, HAVING, subconsultas, índices y transacciones.
 - [supervivencia-2d-coop](https://github.com/IgnacioMeleroBohoyo/supervivencia-2d-coop) — Videojuego 2D de supervivencia cooperativo multijugador en Java y web: historia de rescate, mapa gigante por zonas, mutantes, saqueadores, base con supervivientes y huertos. [Jugar en el navegador](https://ignaciomelerobohoyo.github.io/supervivencia-2d-coop/)
 - [spring-boot-api-tareas](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-tareas) — API REST CRUD de tareas con Spring Boot 3, validación y códigos HTTP.
 - [java-streams-practica](https://github.com/IgnacioMeleroBohoyo/java-streams-practica) — Streams, records y lambdas en Java 21.
@@ -36,8 +38,11 @@ Estoy consolidando lo aprendido en el ciclo con proyectos pequeños y frecuentes
 - [Conversor_unidades](https://github.com/IgnacioMeleroBohoyo/Conversor_unidades)
 - [Ejercicio-Examen-Java](https://github.com/IgnacioMeleroBohoyo/Ejercicio-Examen-Java)
 - [java-streams-practica](https://github.com/IgnacioMeleroBohoyo/java-streams-practica)
+- [java-optional-fechas-ficheros](https://github.com/IgnacioMeleroBohoyo/java-optional-fechas-ficheros)
 
-### Persistencia: JDBC, DAO, SQLite e Hibernate
+### SQL y persistencia: consultas, JDBC, DAO, SQLite e Hibernate
+
+- [sql-consultas-tienda](https://github.com/IgnacioMeleroBohoyo/sql-consultas-tienda)
 
 - [Ejercicios_conexion_BBDD](https://github.com/IgnacioMeleroBohoyo/Ejercicios_conexion_BBDD)
 - [Ejercicios_JDBC_y_SQLite](https://github.com/IgnacioMeleroBohoyo/Ejercicios_JDBC_y_SQLite)
