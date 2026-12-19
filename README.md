@@ -14,6 +14,8 @@ Estoy consolidando lo aprendido en el ciclo con proyectos pequeños y frecuentes
 
 ## Proyectos destacados
 
+- [spring-boot-api-errores-perfiles](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-errores-perfiles) — Spring Boot 3: manejo global de errores con `@RestControllerAdvice`, validación por campos, perfiles dev/prod y tests con MockMvc.
+- [java-genericos-concurrencia-inventario](https://github.com/IgnacioMeleroBohoyo/java-genericos-concurrencia-inventario) — Java moderno: genéricos con límites, enums con comportamiento, records y concurrencia básica con `ExecutorService`.
 - [api-biblioteca-spring-boot](https://github.com/IgnacioMeleroBohoyo/api-biblioteca-spring-boot) — API REST completa de biblioteca: Spring Boot 3, JPA con relaciones, DTO, validación, paginación, préstamos y tests con JUnit/Mockito.
 - [biblioteca-angular-frontend](https://github.com/IgnacioMeleroBohoyo/biblioteca-angular-frontend) — Frontend Angular + TypeScript que consume la API de biblioteca: listado, búsqueda y formularios reactivos.
 - [java-optional-fechas-ficheros](https://github.com/IgnacioMeleroBohoyo/java-optional-fechas-ficheros) — Agenda de eventos en Java moderno: Optional, java.time, ficheros NIO, records y enums.
@@ -39,6 +41,7 @@ Estoy consolidando lo aprendido en el ciclo con proyectos pequeños y frecuentes
 - [Ejercicio-Examen-Java](https://github.com/IgnacioMeleroBohoyo/Ejercicio-Examen-Java)
 - [java-streams-practica](https://github.com/IgnacioMeleroBohoyo/java-streams-practica)
 - [java-optional-fechas-ficheros](https://github.com/IgnacioMeleroBohoyo/java-optional-fechas-ficheros)
+- [java-genericos-concurrencia-inventario](https://github.com/IgnacioMeleroBohoyo/java-genericos-concurrencia-inventario)
 
 ### SQL y persistencia: consultas, JDBC, DAO, SQLite e Hibernate
 
@@ -65,6 +68,8 @@ Estoy consolidando lo aprendido en el ciclo con proyectos pequeños y frecuentes
 - [Ejercicios_springboot2](https://github.com/IgnacioMeleroBohoyo/Ejercicios_springboot2)
 - [Api](https://github.com/IgnacioMeleroBohoyo/Api)
 - [spring-boot-api-tareas](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-tareas)
+- [api-biblioteca-spring-boot](https://github.com/IgnacioMeleroBohoyo/api-biblioteca-spring-boot)
+- [spring-boot-api-errores-perfiles](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-errores-perfiles)
 
 ### Angular y TypeScript
 
@@ -94,8 +99,8 @@ Estoy consolidando lo aprendido en el ciclo con proyectos pequeños y frecuentes
 
 Estoy pasando de ejercicios sueltos a proyectos cada vez más completos:
 
-1. Consolidar Java moderno: streams, records, Optional, fechas y ficheros.
-2. APIs REST con Spring Boot: validación, DTO, manejo de errores y paginación.
+1. Consolidar Java moderno: streams, records, Optional, fechas, ficheros, genéricos y concurrencia básica. ✔
+2. APIs REST con Spring Boot: validación, DTO, manejo global de errores, perfiles y paginación. ✔
 3. Persistencia con Spring Data JPA y PostgreSQL.
 4. Tests con JUnit y Mockito.
 5. Seguridad básica con Spring Security y JWT.
