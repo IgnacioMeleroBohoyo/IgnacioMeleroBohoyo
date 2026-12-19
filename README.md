@@ -14,13 +14,21 @@ Estoy consolidando lo aprendido en el ciclo con proyectos pequeños y frecuentes
 
 ## Proyectos destacados
 
+### 🎮 Tierra Muerta — supervivencia cooperativa en el navegador
+
+**[▶ Jugar ahora](https://ignaciomelerobohoyo.github.io/supervivencia-2d-coop/3d.html)** · [Código fuente](https://github.com/IgnacioMeleroBohoyo/supervivencia-2d-coop)
+
+Videojuego 3D de supervivencia cooperativo que se juega directamente en el navegador, sin registro: creas una partida, compartes un código de 6 letras y hasta 8 amigos se unen desde su casa. Exploras **Isla Amanecer**, una isla con bosque denso, ciudad portuaria, pueblos, puerto, cuevas y montaña nevada, buscando a tu hijo desaparecido mientras saqueas, cazas, cocinas, reclutas supervivientes y levantas tu asentamiento. Incluye primera y tercera persona (tecla V), construcción con troncos tipo The Forest (talas, cargas el tronco al hombro y construyes muros, puertas, torres y cabañas tronco a tronco), armas saqueables, misiones, perro compañero, ciclo día/noche, guardado local y menú de ajustes con teclas reasignables. Es un proyecto personal de aprendizaje con gráficos low-poly estilizados, iterado con feedback de amigos.
+
+- **Tecnologías:** JavaScript, Three.js (WebGL), WebRTC con PeerJS para el cooperativo, HTML5/CSS3, GitHub Pages. El repositorio incluye además una versión descargable en Java y un proyecto Unity.
+
 - [spring-boot-api-errores-perfiles](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-errores-perfiles) — Spring Boot 3: manejo global de errores con `@RestControllerAdvice`, validación por campos, perfiles dev/prod y tests con MockMvc.
 - [java-genericos-concurrencia-inventario](https://github.com/IgnacioMeleroBohoyo/java-genericos-concurrencia-inventario) — Java moderno: genéricos con límites, enums con comportamiento, records y concurrencia básica con `ExecutorService`.
 - [api-biblioteca-spring-boot](https://github.com/IgnacioMeleroBohoyo/api-biblioteca-spring-boot) — API REST completa de biblioteca: Spring Boot 3, JPA con relaciones, DTO, validación, paginación, préstamos y tests con JUnit/Mockito.
 - [biblioteca-angular-frontend](https://github.com/IgnacioMeleroBohoyo/biblioteca-angular-frontend) — Frontend Angular + TypeScript que consume la API de biblioteca: listado, búsqueda y formularios reactivos.
 - [java-optional-fechas-ficheros](https://github.com/IgnacioMeleroBohoyo/java-optional-fechas-ficheros) — Agenda de eventos en Java moderno: Optional, java.time, ficheros NIO, records y enums.
 - [sql-consultas-tienda](https://github.com/IgnacioMeleroBohoyo/sql-consultas-tienda) — Consultas SQL de una tienda: JOIN, GROUP BY, HAVING, subconsultas, índices y transacciones.
-- [supervivencia-2d-coop](https://github.com/IgnacioMeleroBohoyo/supervivencia-2d-coop) — Videojuego 2D de supervivencia cooperativo multijugador en Java y web: historia de rescate, mapa gigante por zonas, mutantes, saqueadores, base con supervivientes y huertos. [Jugar en el navegador](https://ignaciomelerobohoyo.github.io/supervivencia-2d-coop/)
+- [supervivencia-2d-coop](https://github.com/IgnacioMeleroBohoyo/supervivencia-2d-coop) — **Tierra Muerta**: supervivencia cooperativa 3D en el navegador (Three.js + WebRTC), isla explorable, construcción con troncos y primera/tercera persona. [Jugar en el navegador](https://ignaciomelerobohoyo.github.io/supervivencia-2d-coop/3d.html)
 - [spring-boot-api-tareas](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-tareas) — API REST CRUD de tareas con Spring Boot 3, validación y códigos HTTP.
 - [java-streams-practica](https://github.com/IgnacioMeleroBohoyo/java-streams-practica) — Streams, records y lambdas en Java 21.
 - [Spring_angular_bliblioteca](https://github.com/IgnacioMeleroBohoyo/Spring_angular_bliblioteca) — Proyecto Spring Boot + Angular.
@@ -90,6 +98,7 @@ Estoy consolidando lo aprendido en el ciclo con proyectos pequeños y frecuentes
 
 ### Proyectos web y completos
 
+- [supervivencia-2d-coop](https://github.com/IgnacioMeleroBohoyo/supervivencia-2d-coop) — Tierra Muerta, videojuego de supervivencia cooperativo en el navegador. [Jugar](https://ignaciomelerobohoyo.github.io/supervivencia-2d-coop/3d.html)
 - [Escrich](https://github.com/IgnacioMeleroBohoyo/Escrich)
 - [ESCRICH-WEB3](https://github.com/IgnacioMeleroBohoyo/ESCRICH-WEB3)
 - [Chambita1](https://github.com/IgnacioMeleroBohoyo/Chambita1)
