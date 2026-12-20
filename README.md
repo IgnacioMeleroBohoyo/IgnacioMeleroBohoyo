@@ -22,6 +22,8 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 
 - **Tecnologías:** JavaScript, Three.js (WebGL), WebRTC con PeerJS para el cooperativo, HTML5/CSS3, GitHub Pages. El repositorio incluye además una versión descargable en Java y un proyecto Unity.
 
+- [junit5-mockito-servicio-pedidos](https://github.com/IgnacioMeleroBohoyo/junit5-mockito-servicio-pedidos) — Tests unitarios con JUnit 5 y Mockito: mocks, `verify`, `ArgumentCaptor`, tests parametrizados y casos de error sobre un servicio de pedidos.
+- [spring-boot-api-paginacion-filtros](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-paginacion-filtros) — API de catálogo con Spring Boot: paginación con `Pageable`, filtros opcionales combinables, ordenación, DTO y Spring Data JPA.
 - [spring-boot-api-errores-perfiles](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-errores-perfiles) — Spring Boot 3: manejo global de errores con `@RestControllerAdvice`, validación por campos, perfiles dev/prod y tests con MockMvc.
 - [java-genericos-concurrencia-inventario](https://github.com/IgnacioMeleroBohoyo/java-genericos-concurrencia-inventario) — Java moderno: genéricos con límites, enums con comportamiento, records y concurrencia básica con `ExecutorService`.
 - [api-biblioteca-spring-boot](https://github.com/IgnacioMeleroBohoyo/api-biblioteca-spring-boot) — API REST completa de biblioteca: Spring Boot 3, JPA con relaciones, DTO, validación, paginación, préstamos y tests con JUnit/Mockito.
@@ -78,6 +80,8 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [spring-boot-api-tareas](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-tareas)
 - [api-biblioteca-spring-boot](https://github.com/IgnacioMeleroBohoyo/api-biblioteca-spring-boot)
 - [spring-boot-api-errores-perfiles](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-errores-perfiles)
+- [spring-boot-api-paginacion-filtros](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-paginacion-filtros)
+- [junit5-mockito-servicio-pedidos](https://github.com/IgnacioMeleroBohoyo/junit5-mockito-servicio-pedidos) — Tests con JUnit 5 y Mockito.
 
 ### Angular y TypeScript
 
@@ -111,7 +115,7 @@ Estoy pasando de ejercicios sueltos a proyectos cada vez más completos:
 1. Consolidar Java moderno: streams, records, Optional, fechas, ficheros, genéricos y concurrencia básica. ✔
 2. APIs REST con Spring Boot: validación, DTO, manejo global de errores, perfiles y paginación. ✔
 3. Persistencia con Spring Data JPA y PostgreSQL.
-4. Tests con JUnit y Mockito.
+4. Tests con JUnit y Mockito. ✔
 5. Seguridad básica con Spring Security y JWT.
 6. Angular con formularios, rutas y consumo de APIs.
 7. Docker y GitHub Actions para ejecutar y comprobar los proyectos.
