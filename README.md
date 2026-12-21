@@ -82,6 +82,8 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [spring-boot-api-errores-perfiles](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-errores-perfiles)
 - [spring-boot-api-paginacion-filtros](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-paginacion-filtros)
 - [junit5-mockito-servicio-pedidos](https://github.com/IgnacioMeleroBohoyo/junit5-mockito-servicio-pedidos) — Tests con JUnit 5 y Mockito.
+- [spring-data-jpa-relaciones-tienda](https://github.com/IgnacioMeleroBohoyo/spring-data-jpa-relaciones-tienda)
+- [spring-security-jwt-api-usuarios](https://github.com/IgnacioMeleroBohoyo/spring-security-jwt-api-usuarios)
 
 ### Angular y TypeScript
 
@@ -114,9 +116,9 @@ Estoy pasando de ejercicios sueltos a proyectos cada vez más completos:
 
 1. Consolidar Java moderno: streams, records, Optional, fechas, ficheros, genéricos y concurrencia básica. ✔
 2. APIs REST con Spring Boot: validación, DTO, manejo global de errores, perfiles y paginación. ✔
-3. Persistencia con Spring Data JPA y PostgreSQL.
+3. Persistencia con Spring Data JPA y PostgreSQL. ✔
 4. Tests con JUnit y Mockito. ✔
-5. Seguridad básica con Spring Security y JWT.
+5. Seguridad básica con Spring Security y JWT. ✔
 6. Angular con formularios, rutas y consumo de APIs.
 7. Docker y GitHub Actions para ejecutar y comprobar los proyectos.
 
