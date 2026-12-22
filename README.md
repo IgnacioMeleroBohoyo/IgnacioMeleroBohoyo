@@ -10,7 +10,7 @@ Estoy consolidando lo aprendido en el ciclo con proyectos pequeños y frecuentes
 - **Backend:** Spring Boot, APIs REST, JDBC, DAO, Hibernate
 - **Frontend y móvil:** Angular, Android con Kotlin
 - **Bases de datos:** PostgreSQL, MySQL, SQLite
-- **Herramientas:** Git, GitHub, Maven, IntelliJ IDEA, VS Code
+- **Herramientas:** Git, GitHub, Maven, Docker, GitHub Actions, IntelliJ IDEA, VS Code
 
 ## Proyectos destacados
 
@@ -22,6 +22,8 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 
 - **Tecnologías:** JavaScript, Three.js (WebGL), WebRTC con PeerJS para el cooperativo, HTML5/CSS3, GitHub Pages. El repositorio incluye además una versión descargable en Java y un proyecto Unity.
 
+- [docker-github-actions-api-productos](https://github.com/IgnacioMeleroBohoyo/docker-github-actions-api-productos) — API Spring Boot de productos empaquetada con Docker, levantada junto a PostgreSQL con Docker Compose y comprobada en cada push con GitHub Actions.
+- [angular-rutas-guards-panel](https://github.com/IgnacioMeleroBohoyo/angular-rutas-guards-panel) — Panel Angular 18 con rutas protegidas por guard `canActivate`, login con formulario reactivo y datos con `HttpClient`.
 - [junit5-mockito-servicio-pedidos](https://github.com/IgnacioMeleroBohoyo/junit5-mockito-servicio-pedidos) — Tests unitarios con JUnit 5 y Mockito: mocks, `verify`, `ArgumentCaptor`, tests parametrizados y casos de error sobre un servicio de pedidos.
 - [spring-boot-api-paginacion-filtros](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-paginacion-filtros) — API de catálogo con Spring Boot: paginación con `Pageable`, filtros opcionales combinables, ordenación, DTO y Spring Data JPA.
 - [spring-boot-api-errores-perfiles](https://github.com/IgnacioMeleroBohoyo/spring-boot-api-errores-perfiles) — Spring Boot 3: manejo global de errores con `@RestControllerAdvice`, validación por campos, perfiles dev/prod y tests con MockMvc.
@@ -84,6 +86,7 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [junit5-mockito-servicio-pedidos](https://github.com/IgnacioMeleroBohoyo/junit5-mockito-servicio-pedidos) — Tests con JUnit 5 y Mockito.
 - [spring-data-jpa-relaciones-tienda](https://github.com/IgnacioMeleroBohoyo/spring-data-jpa-relaciones-tienda)
 - [spring-security-jwt-api-usuarios](https://github.com/IgnacioMeleroBohoyo/spring-security-jwt-api-usuarios)
+- [docker-github-actions-api-productos](https://github.com/IgnacioMeleroBohoyo/docker-github-actions-api-productos) — Docker, Docker Compose y GitHub Actions.
 
 ### Angular y TypeScript
 
@@ -92,6 +95,8 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [mi-actividad-1](https://github.com/IgnacioMeleroBohoyo/mi-actividad-1)
 - [Spring_angular_bliblioteca](https://github.com/IgnacioMeleroBohoyo/Spring_angular_bliblioteca)
 - [Tienda-Comparadora-Back](https://github.com/IgnacioMeleroBohoyo/Tienda-Comparadora-Back)
+- [biblioteca-angular-frontend](https://github.com/IgnacioMeleroBohoyo/biblioteca-angular-frontend)
+- [angular-rutas-guards-panel](https://github.com/IgnacioMeleroBohoyo/angular-rutas-guards-panel) — Rutas y guards.
 
 ### Kotlin y Android
 
@@ -119,8 +124,8 @@ Estoy pasando de ejercicios sueltos a proyectos cada vez más completos:
 3. Persistencia con Spring Data JPA y PostgreSQL. ✔
 4. Tests con JUnit y Mockito. ✔
 5. Seguridad básica con Spring Security y JWT. ✔
-6. Angular con formularios, rutas y consumo de APIs.
-7. Docker y GitHub Actions para ejecutar y comprobar los proyectos.
+6. Angular con formularios, rutas y consumo de APIs. ✔
+7. Docker y GitHub Actions para ejecutar y comprobar los proyectos. ✔
 
 ## Contacto
 
