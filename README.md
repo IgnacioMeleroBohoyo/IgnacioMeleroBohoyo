@@ -22,6 +22,8 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 
 - **Tecnologías:** JavaScript, Three.js (WebGL), WebRTC con PeerJS para el cooperativo, HTML5/CSS3, GitHub Pages. El repositorio incluye además una versión descargable en Java y un proyecto Unity.
 
+- [kotlin-corrutinas-lista-tareas](https://github.com/IgnacioMeleroBohoyo/kotlin-corrutinas-lista-tareas) — Kotlin: corrutinas con `async`/`await`, sealed class para el estado de pantalla y tests con `runTest`.
+- [java-httpclient-consumo-api](https://github.com/IgnacioMeleroBohoyo/java-httpclient-consumo-api) — Java 21: consumir una API REST con `HttpClient`, records, `Optional` y tests JUnit 5.
 - [docker-github-actions-api-productos](https://github.com/IgnacioMeleroBohoyo/docker-github-actions-api-productos) — API Spring Boot de productos empaquetada con Docker, levantada junto a PostgreSQL con Docker Compose y comprobada en cada push con GitHub Actions.
 - [angular-rutas-guards-panel](https://github.com/IgnacioMeleroBohoyo/angular-rutas-guards-panel) — Panel Angular 18 con rutas protegidas por guard `canActivate`, login con formulario reactivo y datos con `HttpClient`.
 - [junit5-mockito-servicio-pedidos](https://github.com/IgnacioMeleroBohoyo/junit5-mockito-servicio-pedidos) — Tests unitarios con JUnit 5 y Mockito: mocks, `verify`, `ArgumentCaptor`, tests parametrizados y casos de error sobre un servicio de pedidos.
@@ -54,6 +56,7 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [java-streams-practica](https://github.com/IgnacioMeleroBohoyo/java-streams-practica)
 - [java-optional-fechas-ficheros](https://github.com/IgnacioMeleroBohoyo/java-optional-fechas-ficheros)
 - [java-genericos-concurrencia-inventario](https://github.com/IgnacioMeleroBohoyo/java-genericos-concurrencia-inventario)
+- [java-httpclient-consumo-api](https://github.com/IgnacioMeleroBohoyo/java-httpclient-consumo-api) — HttpClient y consumo de APIs REST.
 
 ### SQL y persistencia: consultas, JDBC, DAO, SQLite e Hibernate
 
@@ -106,6 +109,7 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [Ejercicio2_Android](https://github.com/IgnacioMeleroBohoyo/Ejercicio2_Android)
 - [Ejercicio3_Android](https://github.com/IgnacioMeleroBohoyo/Ejercicio3_Android)
 - [Tarea_Ejercicios_Android](https://github.com/IgnacioMeleroBohoyo/Tarea_Ejercicios_Android)
+- [kotlin-corrutinas-lista-tareas](https://github.com/IgnacioMeleroBohoyo/kotlin-corrutinas-lista-tareas) — Corrutinas y estado de pantalla con sealed class.
 
 ### Proyectos web y completos
 
@@ -126,6 +130,7 @@ Estoy pasando de ejercicios sueltos a proyectos cada vez más completos:
 5. Seguridad básica con Spring Security y JWT. ✔
 6. Angular con formularios, rutas y consumo de APIs. ✔
 7. Docker y GitHub Actions para ejecutar y comprobar los proyectos. ✔
+8. Kotlin/Android: corrutinas y listas, y consumo de APIs desde el cliente Java. ✔
 
 ## Contacto
 
