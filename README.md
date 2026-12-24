@@ -22,6 +22,8 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 
 - **Tecnologías:** JavaScript, Three.js (WebGL), WebRTC con PeerJS para el cooperativo, HTML5/CSS3, GitHub Pages. El repositorio incluye además una versión descargable en Java y un proyecto Unity.
 
+- [spring-boot-cache-tareas-programadas](https://github.com/IgnacioMeleroBohoyo/spring-boot-cache-tareas-programadas) — Spring Boot: caché con `@Cacheable`/`@CacheEvict` y tarea programada con `@Scheduled` para el informe de stock, con tests de integración.
+- [sql-funciones-ventana-ventas](https://github.com/IgnacioMeleroBohoyo/sql-funciones-ventana-ventas) — SQL: funciones ventana (`ROW_NUMBER`, `RANK`, `LAG`, `NTILE`, total acumulado y media móvil) sobre ventas de una tienda.
 - [kotlin-corrutinas-lista-tareas](https://github.com/IgnacioMeleroBohoyo/kotlin-corrutinas-lista-tareas) — Kotlin: corrutinas con `async`/`await`, sealed class para el estado de pantalla y tests con `runTest`.
 - [java-httpclient-consumo-api](https://github.com/IgnacioMeleroBohoyo/java-httpclient-consumo-api) — Java 21: consumir una API REST con `HttpClient`, records, `Optional` y tests JUnit 5.
 - [docker-github-actions-api-productos](https://github.com/IgnacioMeleroBohoyo/docker-github-actions-api-productos) — API Spring Boot de productos empaquetada con Docker, levantada junto a PostgreSQL con Docker Compose y comprobada en cada push con GitHub Actions.
@@ -61,6 +63,7 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 ### SQL y persistencia: consultas, JDBC, DAO, SQLite e Hibernate
 
 - [sql-consultas-tienda](https://github.com/IgnacioMeleroBohoyo/sql-consultas-tienda)
+- [sql-funciones-ventana-ventas](https://github.com/IgnacioMeleroBohoyo/sql-funciones-ventana-ventas) — Funciones ventana y CTE.
 
 - [Ejercicios_conexion_BBDD](https://github.com/IgnacioMeleroBohoyo/Ejercicios_conexion_BBDD)
 - [Ejercicios_JDBC_y_SQLite](https://github.com/IgnacioMeleroBohoyo/Ejercicios_JDBC_y_SQLite)
@@ -90,6 +93,7 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [spring-data-jpa-relaciones-tienda](https://github.com/IgnacioMeleroBohoyo/spring-data-jpa-relaciones-tienda)
 - [spring-security-jwt-api-usuarios](https://github.com/IgnacioMeleroBohoyo/spring-security-jwt-api-usuarios)
 - [docker-github-actions-api-productos](https://github.com/IgnacioMeleroBohoyo/docker-github-actions-api-productos) — Docker, Docker Compose y GitHub Actions.
+- [spring-boot-cache-tareas-programadas](https://github.com/IgnacioMeleroBohoyo/spring-boot-cache-tareas-programadas) — Caché y tareas programadas.
 
 ### Angular y TypeScript
 
@@ -131,6 +135,7 @@ Estoy pasando de ejercicios sueltos a proyectos cada vez más completos:
 6. Angular con formularios, rutas y consumo de APIs. ✔
 7. Docker y GitHub Actions para ejecutar y comprobar los proyectos. ✔
 8. Kotlin/Android: corrutinas y listas, y consumo de APIs desde el cliente Java. ✔
+9. Profundizar: SQL con funciones ventana y Spring Boot con caché y tareas programadas.
 
 ## Contacto
 
