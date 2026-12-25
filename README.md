@@ -22,6 +22,8 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 
 - **Tecnologías:** JavaScript, Three.js (WebGL), WebRTC con PeerJS para el cooperativo, HTML5/CSS3, GitHub Pages. El repositorio incluye además una versión descargable en Java y un proyecto Unity.
 
+- [spring-boot-openapi-actuator-productos](https://github.com/IgnacioMeleroBohoyo/spring-boot-openapi-actuator-productos) — Spring Boot: documentación OpenAPI con springdoc/Swagger UI y endpoints de Actuator (`health`, `info`, `metrics`), con tests MockMvc.
+- [java-sealed-records-pagos](https://github.com/IgnacioMeleroBohoyo/java-sealed-records-pagos) — Java 21: sealed interface, records con validación y switch con pattern matching modelando métodos de pago.
 - [spring-boot-cache-tareas-programadas](https://github.com/IgnacioMeleroBohoyo/spring-boot-cache-tareas-programadas) — Spring Boot: caché con `@Cacheable`/`@CacheEvict` y tarea programada con `@Scheduled` para el informe de stock, con tests de integración.
 - [sql-funciones-ventana-ventas](https://github.com/IgnacioMeleroBohoyo/sql-funciones-ventana-ventas) — SQL: funciones ventana (`ROW_NUMBER`, `RANK`, `LAG`, `NTILE`, total acumulado y media móvil) sobre ventas de una tienda.
 - [kotlin-corrutinas-lista-tareas](https://github.com/IgnacioMeleroBohoyo/kotlin-corrutinas-lista-tareas) — Kotlin: corrutinas con `async`/`await`, sealed class para el estado de pantalla y tests con `runTest`.
@@ -59,6 +61,7 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [java-optional-fechas-ficheros](https://github.com/IgnacioMeleroBohoyo/java-optional-fechas-ficheros)
 - [java-genericos-concurrencia-inventario](https://github.com/IgnacioMeleroBohoyo/java-genericos-concurrencia-inventario)
 - [java-httpclient-consumo-api](https://github.com/IgnacioMeleroBohoyo/java-httpclient-consumo-api) — HttpClient y consumo de APIs REST.
+- [java-sealed-records-pagos](https://github.com/IgnacioMeleroBohoyo/java-sealed-records-pagos) — Sealed, records y pattern matching.
 
 ### SQL y persistencia: consultas, JDBC, DAO, SQLite e Hibernate
 
@@ -94,6 +97,7 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [spring-security-jwt-api-usuarios](https://github.com/IgnacioMeleroBohoyo/spring-security-jwt-api-usuarios)
 - [docker-github-actions-api-productos](https://github.com/IgnacioMeleroBohoyo/docker-github-actions-api-productos) — Docker, Docker Compose y GitHub Actions.
 - [spring-boot-cache-tareas-programadas](https://github.com/IgnacioMeleroBohoyo/spring-boot-cache-tareas-programadas) — Caché y tareas programadas.
+- [spring-boot-openapi-actuator-productos](https://github.com/IgnacioMeleroBohoyo/spring-boot-openapi-actuator-productos) — OpenAPI/Swagger UI y Actuator.
 
 ### Angular y TypeScript
 
@@ -135,7 +139,7 @@ Estoy pasando de ejercicios sueltos a proyectos cada vez más completos:
 6. Angular con formularios, rutas y consumo de APIs. ✔
 7. Docker y GitHub Actions para ejecutar y comprobar los proyectos. ✔
 8. Kotlin/Android: corrutinas y listas, y consumo de APIs desde el cliente Java. ✔
-9. Profundizar: SQL con funciones ventana y Spring Boot con caché y tareas programadas.
+9. Profundizar: SQL con funciones ventana, Spring Boot con caché/tareas programadas y OpenAPI/Actuator, y Java moderno con sealed/records/pattern matching.
 
 ## Contacto
 
