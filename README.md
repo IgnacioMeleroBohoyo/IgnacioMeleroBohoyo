@@ -22,6 +22,8 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 
 - **Tecnologías:** JavaScript, Three.js (WebGL), WebRTC con PeerJS para el cooperativo, HTML5/CSS3, GitHub Pages. El repositorio incluye además una versión descargable en Java y un proyecto Unity.
 
+- [spring-boot-restclient-consumo-api](https://github.com/IgnacioMeleroBohoyo/spring-boot-restclient-consumo-api) — Spring Boot: consumo de una API externa con RestClient, timeouts y manejo de errores 404/502, con tests usando MockRestServiceServer.
+- [spring-boot-validacion-dto-registro](https://github.com/IgnacioMeleroBohoyo/spring-boot-validacion-dto-registro) — Spring Boot: validación avanzada de DTOs con validador propio de DNI y validación de contraseñas que coinciden, errores por campo y tests MockMvc.
 - [spring-boot-flyway-migraciones-productos](https://github.com/IgnacioMeleroBohoyo/spring-boot-flyway-migraciones-productos) — Spring Boot: migraciones de base de datos versionadas con Flyway (V1 esquema, V2 datos) e Hibernate en modo validate.
 - [java-virtual-threads-descargas](https://github.com/IgnacioMeleroBohoyo/java-virtual-threads-descargas) — Java 21: hilos virtuales (Project Loom) con descargas simuladas en paralelo y tests que comprueban isVirtual().
 - [spring-boot-openapi-actuator-productos](https://github.com/IgnacioMeleroBohoyo/spring-boot-openapi-actuator-productos) — Spring Boot: documentación OpenAPI con springdoc/Swagger UI y endpoints de Actuator (`health`, `info`, `metrics`), con tests MockMvc.
@@ -102,6 +104,9 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [spring-boot-cache-tareas-programadas](https://github.com/IgnacioMeleroBohoyo/spring-boot-cache-tareas-programadas) — Caché y tareas programadas.
 - [spring-boot-openapi-actuator-productos](https://github.com/IgnacioMeleroBohoyo/spring-boot-openapi-actuator-productos) — OpenAPI/Swagger UI y Actuator.
 - [spring-boot-flyway-migraciones-productos](https://github.com/IgnacioMeleroBohoyo/spring-boot-flyway-migraciones-productos) — Migraciones Flyway versionadas.
+- [spring-boot-validacion-dto-registro](https://github.com/IgnacioMeleroBohoyo/spring-boot-validacion-dto-registro) — Validación avanzada de DTOs y validadores personalizados.
+- [spring-boot-restclient-consumo-api](https://github.com/IgnacioMeleroBohoyo/spring-boot-restclient-consumo-api) — Consumo de APIs externas con RestClient.
+- [spring-boot-flyway-migraciones-productos]
 
 ### Angular y TypeScript
 
@@ -143,7 +148,7 @@ Estoy pasando de ejercicios sueltos a proyectos cada vez más completos:
 6. Angular con formularios, rutas y consumo de APIs. ✔
 7. Docker y GitHub Actions para ejecutar y comprobar los proyectos. ✔
 8. Kotlin/Android: corrutinas y listas, y consumo de APIs desde el cliente Java. ✔
-9. Profundizar: SQL con funciones ventana, Spring Boot con caché/tareas programadas, OpenAPI/Actuator y migraciones Flyway, y Java moderno con sealed/records/pattern matching e hilos virtuales.
+9. Profundizar: SQL con funciones ventana, Spring Boot con caché/tareas programadas, OpenAPI/Actuator y migraciones Flyway, Java moderno con sealed/records/pattern matching e hilos virtuales, validación avanzada de DTOs y consumo de APIs externas con RestClient.
 
 ## Contacto
 
