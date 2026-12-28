@@ -24,6 +24,10 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 
 - [spring-boot-transacciones-pedidos](https://github.com/IgnacioMeleroBohoyo/spring-boot-transacciones-pedidos) — Spring Boot/JPA: transacciones con rollback al crear pedidos.
 - [spring-boot-batch-importacion-csv](https://github.com/IgnacioMeleroBohoyo/spring-boot-batch-importacion-csv) — Spring Batch: importación de clientes desde CSV por bloques, saltando filas inválidas.
+- [spring-boot-restclient-consumo-api](https://github.com/IgnacioMeleroBohoyo/spring-boot-restclient-consumo-api) — Spring Boot: consumo de una API externa con RestClient, timeouts y manejo de errores 404/502, con tests usando MockRestServiceServer.
+- [spring-boot-validacion-dto-registro](https://github.com/IgnacioMeleroBohoyo/spring-boot-validacion-dto-registro) — Spring Boot: validación avanzada de DTOs con validador propio de DNI y validación de contraseñas que coinciden, errores por campo y tests MockMvc.
+- [spring-boot-flyway-migraciones-productos](https://github.com/IgnacioMeleroBohoyo/spring-boot-flyway-migraciones-productos) — Spring Boot: migraciones de base de datos versionadas con Flyway (V1 esquema, V2 datos) e Hibernate en modo validate.
+- [java-virtual-threads-descargas](https://github.com/IgnacioMeleroBohoyo/java-virtual-threads-descargas) — Java 21: hilos virtuales (Project Loom) con descargas simuladas en paralelo y tests que comprueban isVirtual().
 - [spring-boot-openapi-actuator-productos](https://github.com/IgnacioMeleroBohoyo/spring-boot-openapi-actuator-productos) — Spring Boot: documentación OpenAPI con springdoc/Swagger UI y endpoints de Actuator (`health`, `info`, `metrics`), con tests MockMvc.
 - [java-sealed-records-pagos](https://github.com/IgnacioMeleroBohoyo/java-sealed-records-pagos) — Java 21: sealed interface, records con validación y switch con pattern matching modelando métodos de pago.
 - [spring-boot-cache-tareas-programadas](https://github.com/IgnacioMeleroBohoyo/spring-boot-cache-tareas-programadas) — Spring Boot: caché con `@Cacheable`/`@CacheEvict` y tarea programada con `@Scheduled` para el informe de stock, con tests de integración.
@@ -64,6 +68,9 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [java-genericos-concurrencia-inventario](https://github.com/IgnacioMeleroBohoyo/java-genericos-concurrencia-inventario)
 - [java-httpclient-consumo-api](https://github.com/IgnacioMeleroBohoyo/java-httpclient-consumo-api) — HttpClient y consumo de APIs REST.
 - [java-sealed-records-pagos](https://github.com/IgnacioMeleroBohoyo/java-sealed-records-pagos) — Sealed, records y pattern matching.
+=======
+- [java-virtual-threads-descargas](https://github.com/IgnacioMeleroBohoyo/java-virtual-threads-descargas) — Hilos virtuales y concurrencia.
+>>>>>>> origin/main
 
 ### SQL y persistencia: consultas, JDBC, DAO, SQLite e Hibernate
 
@@ -100,6 +107,10 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [docker-github-actions-api-productos](https://github.com/IgnacioMeleroBohoyo/docker-github-actions-api-productos) — Docker, Docker Compose y GitHub Actions.
 - [spring-boot-cache-tareas-programadas](https://github.com/IgnacioMeleroBohoyo/spring-boot-cache-tareas-programadas) — Caché y tareas programadas.
 - [spring-boot-openapi-actuator-productos](https://github.com/IgnacioMeleroBohoyo/spring-boot-openapi-actuator-productos) — OpenAPI/Swagger UI y Actuator.
+<<<<<<< HEAD
+- [spring-boot-flyway-migraciones-productos](https://github.com/IgnacioMeleroBohoyo/spring-boot-flyway-migraciones-productos) — Migraciones Flyway versionadas.
+- [spring-boot-validacion-dto-registro](https://github.com/IgnacioMeleroBohoyo/spring-boot-validacion-dto-registro) — Validación avanzada de DTOs y validadores personalizados.
+- [spring-boot-restclient-consumo-api](https://github.com/IgnacioMeleroBohoyo/spring-boot-restclient-consumo-api) — Consumo de APIs externas con RestClient.
 
 ### Angular y TypeScript
 
@@ -141,7 +152,7 @@ Estoy pasando de ejercicios sueltos a proyectos cada vez más completos:
 6. Angular con formularios, rutas y consumo de APIs. ✔
 7. Docker y GitHub Actions para ejecutar y comprobar los proyectos. ✔
 8. Kotlin/Android: corrutinas y listas, y consumo de APIs desde el cliente Java. ✔
-9. Profundizar: SQL con funciones ventana, Spring Boot con caché/tareas programadas y OpenAPI/Actuator, y Java moderno con sealed/records/pattern matching.
+9. Profundizar: SQL con funciones ventana, Spring Boot con caché/tareas programadas, OpenAPI/Actuator y migraciones Flyway, Java moderno con sealed/records/pattern matching e hilos virtuales, validación avanzada de DTOs y consumo de APIs externas con RestClient.
 
 ## Contacto
 
