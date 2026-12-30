@@ -22,6 +22,10 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 
 - **Tecnologías:** JavaScript, Three.js (WebGL), WebRTC con PeerJS para el cooperativo, HTML5/CSS3, GitHub Pages. El repositorio incluye además una versión descargable en Java y un proyecto Unity.
 
+- [spring-boot-aop-auditoria-acciones](https://github.com/IgnacioMeleroBohoyo/spring-boot-aop-auditoria-acciones) — Spring AOP: auditoría transversal con anotación propia `@Auditable`, duración y registro de errores sin tocar el código de negocio, con tests MockMvc.
+- [spring-boot-jpa-especificaciones-productos](https://github.com/IgnacioMeleroBohoyo/spring-boot-jpa-especificaciones-productos) — Spring Data JPA: filtros dinámicos combinables con `Specification` (categoría, precio máximo, stock y nombre) sobre un catálogo de productos, con tests de integración.
+- [spring-boot-eventos-pedidos](https://github.com/IgnacioMeleroBohoyo/spring-boot-eventos-pedidos) — Spring Boot: eventos de dominio con `ApplicationEventPublisher` y `@EventListener` al crear pedidos.
+- [java-patrones-diseno-tienda](https://github.com/IgnacioMeleroBohoyo/java-patrones-diseno-tienda) — Java: patrones de diseño Strategy, Factory y Observer aplicados a una tienda, con tests JUnit 5.
 - [spring-boot-transacciones-pedidos](https://github.com/IgnacioMeleroBohoyo/spring-boot-transacciones-pedidos) — Spring Boot/JPA: transacciones con rollback al crear pedidos.
 - [spring-boot-batch-importacion-csv](https://github.com/IgnacioMeleroBohoyo/spring-boot-batch-importacion-csv) — Spring Batch: importación de clientes desde CSV por bloques, saltando filas inválidas.
 - [spring-boot-restclient-consumo-api](https://github.com/IgnacioMeleroBohoyo/spring-boot-restclient-consumo-api) — Spring Boot: consumo de una API externa con RestClient, timeouts y manejo de errores 404/502, con tests usando MockRestServiceServer.
@@ -68,9 +72,8 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [java-genericos-concurrencia-inventario](https://github.com/IgnacioMeleroBohoyo/java-genericos-concurrencia-inventario)
 - [java-httpclient-consumo-api](https://github.com/IgnacioMeleroBohoyo/java-httpclient-consumo-api) — HttpClient y consumo de APIs REST.
 - [java-sealed-records-pagos](https://github.com/IgnacioMeleroBohoyo/java-sealed-records-pagos) — Sealed, records y pattern matching.
-=======
 - [java-virtual-threads-descargas](https://github.com/IgnacioMeleroBohoyo/java-virtual-threads-descargas) — Hilos virtuales y concurrencia.
->>>>>>> origin/main
+- [java-patrones-diseno-tienda](https://github.com/IgnacioMeleroBohoyo/java-patrones-diseno-tienda) — Patrones Strategy, Factory y Observer.
 
 ### SQL y persistencia: consultas, JDBC, DAO, SQLite e Hibernate
 
@@ -107,10 +110,14 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [docker-github-actions-api-productos](https://github.com/IgnacioMeleroBohoyo/docker-github-actions-api-productos) — Docker, Docker Compose y GitHub Actions.
 - [spring-boot-cache-tareas-programadas](https://github.com/IgnacioMeleroBohoyo/spring-boot-cache-tareas-programadas) — Caché y tareas programadas.
 - [spring-boot-openapi-actuator-productos](https://github.com/IgnacioMeleroBohoyo/spring-boot-openapi-actuator-productos) — OpenAPI/Swagger UI y Actuator.
-<<<<<<< HEAD
 - [spring-boot-flyway-migraciones-productos](https://github.com/IgnacioMeleroBohoyo/spring-boot-flyway-migraciones-productos) — Migraciones Flyway versionadas.
 - [spring-boot-validacion-dto-registro](https://github.com/IgnacioMeleroBohoyo/spring-boot-validacion-dto-registro) — Validación avanzada de DTOs y validadores personalizados.
 - [spring-boot-restclient-consumo-api](https://github.com/IgnacioMeleroBohoyo/spring-boot-restclient-consumo-api) — Consumo de APIs externas con RestClient.
+- [spring-boot-transacciones-pedidos](https://github.com/IgnacioMeleroBohoyo/spring-boot-transacciones-pedidos) — Transacciones JPA y rollback.
+- [spring-boot-batch-importacion-csv](https://github.com/IgnacioMeleroBohoyo/spring-boot-batch-importacion-csv) — Spring Batch e importación CSV por bloques.
+- [spring-boot-eventos-pedidos](https://github.com/IgnacioMeleroBohoyo/spring-boot-eventos-pedidos) — Eventos de dominio con ApplicationEventPublisher.
+- [spring-boot-jpa-especificaciones-productos](https://github.com/IgnacioMeleroBohoyo/spring-boot-jpa-especificaciones-productos) — Filtros dinámicos con JPA Specifications.
+- [spring-boot-aop-auditoria-acciones](https://github.com/IgnacioMeleroBohoyo/spring-boot-aop-auditoria-acciones) — Auditoría transversal con Spring AOP.
 
 ### Angular y TypeScript
 
@@ -152,7 +159,7 @@ Estoy pasando de ejercicios sueltos a proyectos cada vez más completos:
 6. Angular con formularios, rutas y consumo de APIs. ✔
 7. Docker y GitHub Actions para ejecutar y comprobar los proyectos. ✔
 8. Kotlin/Android: corrutinas y listas, y consumo de APIs desde el cliente Java. ✔
-9. Profundizar: SQL con funciones ventana, Spring Boot con caché/tareas programadas, OpenAPI/Actuator y migraciones Flyway, Java moderno con sealed/records/pattern matching e hilos virtuales, validación avanzada de DTOs y consumo de APIs externas con RestClient.
+9. Profundizar: SQL con funciones ventana, Spring Boot con caché/tareas programadas, OpenAPI/Actuator y migraciones Flyway, Java moderno con sealed/records/pattern matching e hilos virtuales, validación avanzada de DTOs, consumo de APIs externas con RestClient, transacciones y Spring Batch, patrones de diseño, eventos de dominio, filtros dinámicos con JPA Specifications y auditoría con Spring AOP.
 
 ## Contacto
 
