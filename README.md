@@ -22,6 +22,8 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 
 - **Tecnologías:** JavaScript, Three.js (WebGL), WebRTC con PeerJS para el cooperativo, HTML5/CSS3, GitHub Pages. El repositorio incluye además una versión descargable en Java y un proyecto Unity.
 
+- [spring-boot-subida-ficheros-documentos](https://github.com/IgnacioMeleroBohoyo/spring-boot-subida-ficheros-documentos) — Spring Boot: subida y descarga segura de ficheros con `MultipartFile`, validación de extensión, tamaño máximo y nombre saneado, con tests MockMvc.
+- [spring-boot-jpa-informes-ventas](https://github.com/IgnacioMeleroBohoyo/spring-boot-jpa-informes-ventas) — Spring Data JPA: informes de ventas agrupados por categoría con `@Query`, `GROUP BY` y proyecciones de interfaz, con tests `@DataJpaTest`.
 - [spring-boot-aop-auditoria-acciones](https://github.com/IgnacioMeleroBohoyo/spring-boot-aop-auditoria-acciones) — Spring AOP: auditoría transversal con anotación propia `@Auditable`, duración y registro de errores sin tocar el código de negocio, con tests MockMvc.
 - [spring-boot-jpa-especificaciones-productos](https://github.com/IgnacioMeleroBohoyo/spring-boot-jpa-especificaciones-productos) — Spring Data JPA: filtros dinámicos combinables con `Specification` (categoría, precio máximo, stock y nombre) sobre un catálogo de productos, con tests de integración.
 - [spring-boot-eventos-pedidos](https://github.com/IgnacioMeleroBohoyo/spring-boot-eventos-pedidos) — Spring Boot: eventos de dominio con `ApplicationEventPublisher` y `@EventListener` al crear pedidos.
@@ -118,6 +120,8 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [spring-boot-eventos-pedidos](https://github.com/IgnacioMeleroBohoyo/spring-boot-eventos-pedidos) — Eventos de dominio con ApplicationEventPublisher.
 - [spring-boot-jpa-especificaciones-productos](https://github.com/IgnacioMeleroBohoyo/spring-boot-jpa-especificaciones-productos) — Filtros dinámicos con JPA Specifications.
 - [spring-boot-aop-auditoria-acciones](https://github.com/IgnacioMeleroBohoyo/spring-boot-aop-auditoria-acciones) — Auditoría transversal con Spring AOP.
+- [spring-boot-jpa-informes-ventas](https://github.com/IgnacioMeleroBohoyo/spring-boot-jpa-informes-ventas) — Informes agrupados con proyecciones JPA.
+- [spring-boot-subida-ficheros-documentos](https://github.com/IgnacioMeleroBohoyo/spring-boot-subida-ficheros-documentos) — Subida y descarga segura de ficheros.
 
 ### Angular y TypeScript
 
