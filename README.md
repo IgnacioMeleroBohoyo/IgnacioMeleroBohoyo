@@ -22,6 +22,8 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 
 - **Tecnologías:** JavaScript, Three.js (WebGL), WebRTC con PeerJS para el cooperativo, HTML5/CSS3, GitHub Pages. El repositorio incluye además una versión descargable en Java y un proyecto Unity.
 
+- [spring-boot-async-notificaciones](https://github.com/IgnacioMeleroBohoyo/spring-boot-async-notificaciones) — Spring Boot: notificaciones asíncronas con `@Async`, `CompletableFuture` y respuesta 202 Accepted, con tests.
+- [java-colecciones-comparadores-inventario](https://github.com/IgnacioMeleroBohoyo/java-colecciones-comparadores-inventario) — Java: colecciones (`HashMap`, `TreeSet`), `Comparator` compuesto y `Map.merge` en un inventario, con tests JUnit 5.
 - [spring-boot-subida-ficheros-documentos](https://github.com/IgnacioMeleroBohoyo/spring-boot-subida-ficheros-documentos) — Spring Boot: subida y descarga segura de ficheros con `MultipartFile`, validación de extensión, tamaño máximo y nombre saneado, con tests MockMvc.
 - [spring-boot-jpa-informes-ventas](https://github.com/IgnacioMeleroBohoyo/spring-boot-jpa-informes-ventas) — Spring Data JPA: informes de ventas agrupados por categoría con `@Query`, `GROUP BY` y proyecciones de interfaz, con tests `@DataJpaTest`.
 - [spring-boot-aop-auditoria-acciones](https://github.com/IgnacioMeleroBohoyo/spring-boot-aop-auditoria-acciones) — Spring AOP: auditoría transversal con anotación propia `@Auditable`, duración y registro de errores sin tocar el código de negocio, con tests MockMvc.
@@ -76,6 +78,7 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [java-sealed-records-pagos](https://github.com/IgnacioMeleroBohoyo/java-sealed-records-pagos) — Sealed, records y pattern matching.
 - [java-virtual-threads-descargas](https://github.com/IgnacioMeleroBohoyo/java-virtual-threads-descargas) — Hilos virtuales y concurrencia.
 - [java-patrones-diseno-tienda](https://github.com/IgnacioMeleroBohoyo/java-patrones-diseno-tienda) — Patrones Strategy, Factory y Observer.
+- [java-colecciones-comparadores-inventario](https://github.com/IgnacioMeleroBohoyo/java-colecciones-comparadores-inventario) — Colecciones, comparadores y agrupación por categoría.
 
 ### SQL y persistencia: consultas, JDBC, DAO, SQLite e Hibernate
 
@@ -122,6 +125,7 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [spring-boot-aop-auditoria-acciones](https://github.com/IgnacioMeleroBohoyo/spring-boot-aop-auditoria-acciones) — Auditoría transversal con Spring AOP.
 - [spring-boot-jpa-informes-ventas](https://github.com/IgnacioMeleroBohoyo/spring-boot-jpa-informes-ventas) — Informes agrupados con proyecciones JPA.
 - [spring-boot-subida-ficheros-documentos](https://github.com/IgnacioMeleroBohoyo/spring-boot-subida-ficheros-documentos) — Subida y descarga segura de ficheros.
+- [spring-boot-async-notificaciones](https://github.com/IgnacioMeleroBohoyo/spring-boot-async-notificaciones) — Tareas asíncronas con @Async y CompletableFuture.
 
 ### Angular y TypeScript
 
