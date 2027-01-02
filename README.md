@@ -22,6 +22,8 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 
 - **Tecnologías:** JavaScript, Three.js (WebGL), WebRTC con PeerJS para el cooperativo, HTML5/CSS3, GitHub Pages. El repositorio incluye además una versión descargable en Java y un proyecto Unity.
 
+- [spring-boot-rate-limiting-api](https://github.com/IgnacioMeleroBohoyo/spring-boot-rate-limiting-api) — Spring Boot: límite de peticiones por cliente con interceptor, cabecera `X-RateLimit-Remaining` y respuesta 429 con `Retry-After`, con tests.
+- [java-excepciones-personalizadas-cuentas](https://github.com/IgnacioMeleroBohoyo/java-excepciones-personalizadas-cuentas) — Java: excepciones personalizadas y validación de importes con `BigDecimal` en cuentas de ejemplo, con tests JUnit 5.
 - [spring-boot-async-notificaciones](https://github.com/IgnacioMeleroBohoyo/spring-boot-async-notificaciones) — Spring Boot: notificaciones asíncronas con `@Async`, `CompletableFuture` y respuesta 202 Accepted, con tests.
 - [java-colecciones-comparadores-inventario](https://github.com/IgnacioMeleroBohoyo/java-colecciones-comparadores-inventario) — Java: colecciones (`HashMap`, `TreeSet`), `Comparator` compuesto y `Map.merge` en un inventario, con tests JUnit 5.
 - [spring-boot-subida-ficheros-documentos](https://github.com/IgnacioMeleroBohoyo/spring-boot-subida-ficheros-documentos) — Spring Boot: subida y descarga segura de ficheros con `MultipartFile`, validación de extensión, tamaño máximo y nombre saneado, con tests MockMvc.
@@ -79,6 +81,7 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [java-virtual-threads-descargas](https://github.com/IgnacioMeleroBohoyo/java-virtual-threads-descargas) — Hilos virtuales y concurrencia.
 - [java-patrones-diseno-tienda](https://github.com/IgnacioMeleroBohoyo/java-patrones-diseno-tienda) — Patrones Strategy, Factory y Observer.
 - [java-colecciones-comparadores-inventario](https://github.com/IgnacioMeleroBohoyo/java-colecciones-comparadores-inventario) — Colecciones, comparadores y agrupación por categoría.
+- [java-excepciones-personalizadas-cuentas](https://github.com/IgnacioMeleroBohoyo/java-excepciones-personalizadas-cuentas) — Excepciones personalizadas y validación con BigDecimal.
 
 ### SQL y persistencia: consultas, JDBC, DAO, SQLite e Hibernate
 
@@ -126,6 +129,7 @@ Videojuego 3D de supervivencia cooperativo que se juega directamente en el naveg
 - [spring-boot-jpa-informes-ventas](https://github.com/IgnacioMeleroBohoyo/spring-boot-jpa-informes-ventas) — Informes agrupados con proyecciones JPA.
 - [spring-boot-subida-ficheros-documentos](https://github.com/IgnacioMeleroBohoyo/spring-boot-subida-ficheros-documentos) — Subida y descarga segura de ficheros.
 - [spring-boot-async-notificaciones](https://github.com/IgnacioMeleroBohoyo/spring-boot-async-notificaciones) — Tareas asíncronas con @Async y CompletableFuture.
+- [spring-boot-rate-limiting-api](https://github.com/IgnacioMeleroBohoyo/spring-boot-rate-limiting-api) — Límite de peticiones por cliente y respuesta 429.
 
 ### Angular y TypeScript
 
@@ -167,7 +171,7 @@ Estoy pasando de ejercicios sueltos a proyectos cada vez más completos:
 6. Angular con formularios, rutas y consumo de APIs. ✔
 7. Docker y GitHub Actions para ejecutar y comprobar los proyectos. ✔
 8. Kotlin/Android: corrutinas y listas, y consumo de APIs desde el cliente Java. ✔
-9. Profundizar: SQL con funciones ventana, Spring Boot con caché/tareas programadas, OpenAPI/Actuator y migraciones Flyway, Java moderno con sealed/records/pattern matching e hilos virtuales, validación avanzada de DTOs, consumo de APIs externas con RestClient, transacciones y Spring Batch, patrones de diseño, eventos de dominio, filtros dinámicos con JPA Specifications y auditoría con Spring AOP.
+9. Profundizar: SQL con funciones ventana, Spring Boot con caché/tareas programadas, OpenAPI/Actuator y migraciones Flyway, Java moderno con sealed/records/pattern matching e hilos virtuales, validación avanzada de DTOs, consumo de APIs externas con RestClient, transacciones y Spring Batch, patrones de diseño, eventos de dominio, filtros dinámicos con JPA Specifications, auditoría con Spring AOP, informes JPA, subida de ficheros, tareas asíncronas, excepciones personalizadas y límite de peticiones en la API.
 
 ## Contacto
 
